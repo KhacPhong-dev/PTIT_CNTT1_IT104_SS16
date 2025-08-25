@@ -1,0 +1,36 @@
+.b2-container {
+    background-color: #1e1e1e;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.b2-box {
+    background-color: #e6f4ff;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    width: 350px;
+}
+
+.b2-message {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.b2-button {
+    background-color: #007bff;
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.b2-button:hover {
+    background-color: #0056b3;
+}

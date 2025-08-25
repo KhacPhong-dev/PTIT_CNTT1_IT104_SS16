@@ -1,0 +1,63 @@
+.b3-container {
+    background-color: #2c2c2c;
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn.primary {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.btn.secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn.success {
+    background-color: #198754;
+    color: white;
+}
+
+.btn.warning {
+    background-color: #ffc107;
+    color: black;
+}
+
+.btn.danger {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn.info {
+    background-color: #0dcaf0;
+    color: black;
+}
+
+.btn.light {
+    background-color: #f8f9fa;
+    color: black;
+}
+
+.btn.dark {
+    background-color: #212529;
+    color: white;
+}
+
+.btn.link {
+    background-color: transparent;
+    color: #0d6efd;
+    text-decoration: underline;
+    padding: 8px;
+}
